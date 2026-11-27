@@ -1,0 +1,6 @@
+url: https://github.com/innocabroad/dsh-excel-schema
+name: innocabroad/dsh-excel-schema
+category: tools
+description:
+  en: Excel structure contracts for agents that must not read data.
+  zh: 为不能读数据的 Agent 提供 Excel 结构契约。
