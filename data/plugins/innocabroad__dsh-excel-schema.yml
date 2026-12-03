@@ -1,0 +1,6 @@
+url: https://github.com/innocabroad/dsh-excel-schema
+name: innocabroad/dsh-excel-schema
+category: tools
+description:
+  en: 'Local Excel data profiling for AI: schema inference and descriptive statistics, without sending data rows.'
+  zh: 本地生成 Excel 数据画像（模式推断与描述性统计），不把数据行发给 AI。
